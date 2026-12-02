@@ -1,24 +1,35 @@
-# Home Care Agency Platform: Client Deployment (Las Vegas)
+# Home Care Operations Platform
 
-> 🔒 **Showcase repo.** This system was built for a real business and holds client data, so the source code and the client's identity are private. This page covers the engagement and what I shipped.
+Intake website, owner dashboard, and AI agent built for a home care agency in Las Vegas.
 
-## The engagement
-A home care business owner in the Las Vegas area had two bottlenecks: **winning new clients** and **hiring enough caregivers**. I scoped the work with her directly, then designed, built, and deployed the system, and I still operate it.
+**Source:** Private (built for a client; the client's identity is not published)
 
-## What I built
-- **Client-intake funnel:** a website and intake flow that captures families looking for care and routes them into her CRM
-- **Caregiver-recruiting funnel:** a separate funnel to attract and collect caregiver applicants
-- **AI caregiver screener:** an AI agent that pre-qualifies applicants before a human reviews them, so the owner spends her time on the best candidates
-- **Owner dashboard:** she manages leads and applicants from her own login, powered by [LeadReff](https://github.com/AminShawa/leadreff)
-- **Platform operations:** I run it as the operator, including access control, billing, and support
+## Status
 
-## Why it matters
-This is forward-deployed work end to end: sit with the operator, find the real constraint, ship software into her day-to-day, and stay accountable for the results.
+| Component | Status |
+|---|---|
+| Client-intake website with two-step care request form | Live |
+| Platform layer (CRM, client login, invoicing, payments), built on [LeadReff](https://github.com/AminShawa/leadreff) | Live |
+| Owner dashboard and AI agent | Working prototype on example data |
+| AI caregiver screener (chat backend) | Built, not yet deployed |
+| Two-way SMS and per-client infrastructure | Planned |
+
+## Overview
+
+The agency had two constraints: hiring caregivers fast enough, and calling back families (especially private-pay families) before they went elsewhere. Its operations were spread across job boards, a personal phone, spreadsheets, and paper schedules. The project consolidates them into one system.
+
+## Owner dashboard and AI agent
+
+- **Dashboard:** daily priorities, unified messages, applicant and family pipelines, weekly schedule with call-off coverage, billing, and results by ad source
+- **Agent design:** a tool-calling agent with 24 tools covering data lookup (applicants, families, schedule, invoices), pipeline and scheduling actions, and communication
+- **Human-in-the-loop:** every outbound action (texts, emails, invoices, coverage requests) appears as an approval card and is sent only after the owner approves it
 
 ## Tech
-React · TypeScript · Supabase · Claude API (built on the LeadReff platform)
+
+React, TypeScript, Supabase, Stripe, Claude API
 
 ## Screenshots
-**Owner dashboard** (demo with example data): the day's priorities, new applicants, families waiting for a call back, and an AI assistant the owner can ask "who should I call first?"
+
+Owner dashboard (prototype, example data)
 
 ![Home care owner dashboard](screenshots/home-care-1-owner-dashboard.png)
