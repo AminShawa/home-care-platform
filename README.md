@@ -17,3 +17,8 @@ This is forward-deployed work end to end: sit with the operator, find the real c
 
 ## Tech
 React · TypeScript · Supabase · Claude API (built on the LeadReff platform)
+
+## Screenshots
+**Owner dashboard** (demo with example data): the day's priorities, new applicants, families waiting for a call back, and an AI assistant the owner can ask "who should I call first?"
+
+![Home care owner dashboard](screenshots/home-care-1-owner-dashboard.png)
